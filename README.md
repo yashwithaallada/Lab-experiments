@@ -62,6 +62,127 @@ Calculator.c-This program is to simulate a calculator using switch.
 
 Leap year.c-This program is to verify whether a given year is leap year.
 
+Week-6:
 
+Factorial.c: This program is to find the factorial of a given number using a loop.
 
+Prime.c: This program is to check whether a given number is a prime number or not.
 
+Palindrome.c: This program is to check whether a given number is a palindrome or not.
+
+Pyramid.c: This program is to construct a pyramid of numbers.
+
+Week-7:
+
+NCR.c: This program is to calculate the NCR value.
+
+Factorial fn.c: This program is to calculate the factorial of a number using a user-defined function with
+proper function declaration and function calling.
+
+#define.c: This program is to calculate the area of a circle and the perimeter of a rectangle using
+preprocessor directives (#define, #include and macros).
+
+Calci.c: This program is to create a menu-driven calculator using user-defined functions for addition,
+subtraction, multiplication, and division.
+
+Maxmin4.c: This program is to find the maximum and minimum of three numbers using a function with
+arguments and a return value.
+
+Week-8:
+
+Fibonacci.c: This program is to generate the Fibonacci series using recursion.
+
+Lcm.c: This program is to find the LCM of two numbers using recursion.
+
+Recfact.c: This program is to find the factorial of a number using recursion.
+
+Recsum.c: This program is to find the sum of the series using recursion.
+
+Week-9:
+
+Minmax1D.c: This program is to find the minimum and maximum of a 1D integer array.
+
+Linsearch1D.c: This program is to perform linear search on a 1D array.
+
+Duplicate.c: This program is to eliminate duplicate elements in an array.
+
+2'sComp.c: This program is to find the two's complement of the given binary number.
+
+Reverse1D.c: This program is to find the reverse of a 1D integer array.
+
+Week-10:
+
+Bubblesort.c: This program is to sort array elements using the bubble sort technique.
+
+Matproduct.c: This program is to perform multiplication of two matrices.
+
+Matsum.c: This program is to perform addition of two matrices.
+
+Transpose.c: This program is to find the transpose of a given matrix.
+
+Week-11:
+
+Danglingptr.c: This program is to demonstrate the dangling pointer problem.
+
+Strcpyptr.c: This program is to copy one string into another using a pointer.
+
+Swapcbr.c: This program is to swap two numbers using call by reference.
+
+Strptr.c: This program is to find the number of lowercase letters, uppercase letters, digits, and other
+characters using pointers.
+
+Week-12:
+
+Revwith.c: This program is to reverse a string using a built-in string function.
+
+Revwithout.c: This program is to reverse a string without using a built-in string function.
+
+Strcat.c: This program is to concatenate two strings using the standard string handling function and
+display the resulting string.
+
+Strcmp.c: This program is to compare two strings using the standard string handling function.
+
+Strconcat.c: This program is to concatenate two strings without using built-in functions.
+
+Strcpy.c: This program is to copy one string into another using the standard string handling function.
+
+Strlen.c: This program is to find the length of a string without using a built-in function.
+
+Week-13:
+
+Calloc().c: This program is to enter and store students' data using the calloc() and display the list of
+failed students.
+
+Malloc().c: This program is to find the sum of a 1D array using the malloc().
+
+Command.c: This program is to read students' names and marks from the command line and display
+the students' details along with the total.
+
+Realloc().c: This program is to implement the realloc().
+
+Week-14:
+
+StructBook.c: This program is to define a structure book with book ID, title, author, and price and
+display the details of a book.
+
+Structcpy.c: This program is to copy one structure variable to another structure of the same type.
+
+Structmarks.c: This program is to find the total and average marks of n students in five subjects using
+structures.
+
+Union.c: This program is to declare a union containing an integer, a character, and a float, read a value
+into each member.
+
+Week-15:
+
+File().c: This program is to write and read text into a file.
+
+Filecpy.c: This program is to copy the contents of one file to another file.
+
+Filelines.c: This program is to find the number of lines, words, and characters in a file.
+
+Filemerge.c: This program is to merge two files into a third file using command-line arguments.
+
+fread().c: This program is to write and read text into a binary file using the fread() and fwrite() functions.
+
+Lastchar.c: This program is to print the last N characters of a given file.
