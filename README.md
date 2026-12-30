@@ -186,3 +186,13 @@ Filemerge.c: This program is to merge two files into a third file using command-
 fread().c: This program is to write and read text into a binary file using the fread() and fwrite() functions.
 
 Lastchar.c: This program is to print the last N characters of a given file.
+
+Micro projects:
+
+AgeDOB.c: This is the program to calculate the age for a given date of birth, taking the current date from the system and considering all the cases.
+  
+Record.c: This is a menu-driven C program for a student record management system using structures, arrays of structures, and binary file handling (fwrite or fread) to add, display, search, and update student records.
+
+Tic-Tac-Toe.c: This is the C program for a two-player TicTacToe game using 2D arrays and user-defined functions to display the board, accept moves, and decide win, draw, or invalid move.
+
+Contactbook.c: This is the C program for a contact book using dynamic memory, structures, pointers, malloc() or realloc(), and string handling functions to add, search, delete, and display contacts.
